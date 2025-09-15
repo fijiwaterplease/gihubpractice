@@ -1,0 +1,31 @@
+CREATING A GIT REPO LINK
+
+have hte terminal pointed to the WHOLE folder you want turned into a git
+- git init
+
+add your files
+- git add .
+
+commit your files
+- git commit -m "msg"
+ 
+also config usernames and stuff
+- git config --global user.email "EMAIL"
+- git config --global user.name "NAME"
+
+then go to github.com and create a repo
+copy the repo URL and type
+- git remote add origin LINK
+
+then push code to github
+git push -u origin main
+
+
+CREATING VERSIONS
+- git tag v1.0.0
+- git push origin v1.0.0
+
+then create a release on git hub
+go to repo
+click releases and draft a new release
+select tag v1.0.0, add release notes and publish
