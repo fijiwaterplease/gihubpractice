@@ -29,3 +29,31 @@ then create a release on git hub
 go to repo
 click releases and draft a new release
 select tag v1.0.0, add release notes and publish
+
+
+BRANCHING AND MERGING
+to create a new branch, run
+- git checkout -b whatever/something-here
+
+add files
+- git add .
+- git commit -m "Add my new feature"
+
+push the branch to git hub
+- git push origin whatever/something-here
+
+create a pull request
+go to repo
+click compare and pull request
+add a description and submit a Prepare
+
+review with ur squad or yourself
+if ready click merge pull request on github
+
+then go back to main branch
+git checkout main
+
+opt: delete the branch after MERGING
+
+git branch -d whatever/something-here
+git push origin --delete whatever/sometihng-here
